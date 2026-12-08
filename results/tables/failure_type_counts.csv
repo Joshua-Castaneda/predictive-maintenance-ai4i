@@ -1,0 +1,6 @@
+failure_type,code,flagged_rows,flagged_rows_that_are_machine_failures
+Tool wear,TWF,46,46
+Heat dissipation,HDF,115,115
+Power,PWF,95,95
+Overstrain,OSF,98,98
+Random,RNF,19,1

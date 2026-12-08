@@ -1,0 +1,8 @@
+,type_code,air_temp_k,process_temp_k,rot_speed_rpm,torque_nm,tool_wear_min,machine_failure
+type_code,1.0,-0.02,-0.01,0.0,0.0,-0.01,-0.04
+air_temp_k,-0.02,1.0,0.88,0.02,-0.01,0.01,0.08
+process_temp_k,-0.01,0.88,1.0,0.02,-0.01,0.01,0.04
+rot_speed_rpm,0.0,0.02,0.02,1.0,-0.88,0.0,-0.04
+torque_nm,0.0,-0.01,-0.01,-0.88,1.0,0.0,0.19
+tool_wear_min,-0.01,0.01,0.01,0.0,0.0,1.0,0.11
+machine_failure,-0.04,0.08,0.04,-0.04,0.19,0.11,1.0

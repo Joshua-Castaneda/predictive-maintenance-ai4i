@@ -1,0 +1,10 @@
+feature,mean_abs_shap,share_pct
+Rotational speed [rpm],0.0172,20.0834
+Temp. difference [K],0.016,18.6913
+Tool wear x torque,0.0142,16.5458
+Tool wear [min],0.0112,13.0924
+Power [W],0.0094,10.9747
+Torque [Nm],0.008,9.3436
+Air temperature [K],0.0052,6.0854
+Product type (L/M/H),0.0023,2.7407
+Process temperature [K],0.0021,2.4426

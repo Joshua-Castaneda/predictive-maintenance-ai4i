@@ -1,0 +1,20 @@
+model,threshold_rule,threshold,accuracy,precision,recall,f1,roc_auc,pr_auc,tp,fn,fp,tn,selected
+Always 'no failure',0.5 (default),0.5,0.966,0.0,0.0,0.0,0.5,0.034,0,68,0,1932,False
+Logistic regression + no balancing,0.5 (default),0.5,0.9675,0.5714,0.1765,0.2697,0.9258,0.4686,12,56,9,1923,False
+Logistic regression + no balancing,tuned on CV,0.0446,0.878,0.1966,0.8382,0.3184,0.9258,0.4686,57,11,233,1699,False
+Logistic regression + class weights,0.5 (default),0.5,0.8575,0.178,0.8824,0.2963,0.9393,0.4336,60,8,277,1655,False
+Logistic regression + class weights,tuned on CV,0.5696,0.888,0.2132,0.8529,0.3412,0.9393,0.4336,58,10,214,1718,False
+Logistic regression + SMOTE,0.5 (default),0.5,0.862,0.1829,0.8824,0.303,0.9389,0.4227,60,8,268,1664,False
+Logistic regression + SMOTE,tuned on CV,0.5423,0.883,0.2077,0.8676,0.3352,0.9389,0.4227,59,9,225,1707,False
+Random forest + no balancing,0.5 (default),0.5,0.9925,0.9649,0.8088,0.88,0.9774,0.8947,55,13,2,1930,False
+Random forest + no balancing,tuned on CV,0.613,0.9915,0.9636,0.7794,0.8618,0.9774,0.8947,53,15,2,1930,True
+Random forest + class weights,0.5 (default),0.5,0.9895,0.8507,0.8382,0.8444,0.9708,0.8654,57,11,10,1922,False
+Random forest + class weights,tuned on CV,0.7056,0.9915,0.9636,0.7794,0.8618,0.9708,0.8654,53,15,2,1930,False
+Random forest + SMOTE,0.5 (default),0.5,0.976,0.6042,0.8529,0.7073,0.9815,0.8669,58,10,38,1894,False
+Random forest + SMOTE,tuned on CV,0.6959,0.988,0.8548,0.7794,0.8154,0.9815,0.8669,53,15,9,1923,False
+XGBoost + no balancing,0.5 (default),0.5,0.9915,0.9322,0.8088,0.8661,0.9871,0.8924,55,13,4,1928,False
+XGBoost + no balancing,tuned on CV,0.2793,0.9915,0.918,0.8235,0.8682,0.9871,0.8924,56,12,5,1927,False
+XGBoost + class weights,0.5 (default),0.5,0.9865,0.7887,0.8235,0.8058,0.9863,0.8912,56,12,15,1917,False
+XGBoost + class weights,tuned on CV,0.6948,0.991,0.9167,0.8088,0.8594,0.9863,0.8912,55,13,5,1927,False
+XGBoost + SMOTE,0.5 (default),0.5,0.976,0.6042,0.8529,0.7073,0.981,0.8729,58,10,38,1894,False
+XGBoost + SMOTE,tuned on CV,0.8007,0.991,0.9167,0.8088,0.8594,0.981,0.8729,55,13,5,1927,False

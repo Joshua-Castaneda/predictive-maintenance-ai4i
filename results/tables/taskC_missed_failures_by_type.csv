@@ -1,0 +1,7 @@
+group,test_failures,caught,missed,recall
+Heat dissipation,28,24,4,0.857
+Overstrain,15,15,0,1.0
+Power,12,12,0,1.0
+Tool wear,9,0,9,0.0
+More than one type,2,2,0,1.0
+No failure type recorded,2,0,2,0.0

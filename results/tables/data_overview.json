@@ -1,0 +1,15 @@
+{
+  "rows": 10000,
+  "columns": 14,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "failures": 339,
+  "failure_rate_pct": 3.39,
+  "accuracy_of_always_no_failure_pct": 96.61,
+  "failures_without_any_failure_type": 9,
+  "random_failure_flag_but_no_machine_failure": 18,
+  "failures_with_more_than_one_type": 24,
+  "tool_wear_failures_at_200_min_or_more": 45,
+  "rows_at_200_min_wear_or_more": 801,
+  "healthy_rows_at_200_min_wear_or_more": 678
+}

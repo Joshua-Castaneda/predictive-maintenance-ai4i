@@ -1,0 +1,4 @@
+type,rows,failures,share_of_rows_pct,failure_rate_pct
+L,6000,235,60.0,3.92
+M,2997,83,30.0,2.77
+H,1003,21,10.0,2.09

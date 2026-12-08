@@ -1,0 +1,13 @@
+failure_type,code,positives_among_failures,model,model_key,recall_mean,precision_mean,f1_mean,roc_auc_mean,recall_std,precision_std,f1_std,roc_auc_std
+Heat dissipation,HDF,115,Always 'no failure',dummy,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0
+Heat dissipation,HDF,115,Logistic regression + class weights,logreg,1.0,0.8897,0.941,0.989,0.0,0.0466,0.0263,0.0091
+Heat dissipation,HDF,115,Random forest + class weights,rf,0.9965,0.9688,0.9822,0.9991,0.012,0.0292,0.0157,0.0016
+Overstrain,OSF,98,Always 'no failure',dummy,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0
+Overstrain,OSF,98,Logistic regression + class weights,logreg,1.0,0.8911,0.941,0.9967,0.0,0.0709,0.0403,0.0043
+Overstrain,OSF,98,Random forest + class weights,rf,1.0,0.9687,0.9835,0.9997,0.0,0.0468,0.0248,0.0007
+Power,PWF,95,Always 'no failure',dummy,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0
+Power,PWF,95,Logistic regression + class weights,logreg,0.9516,0.9011,0.9239,0.9944,0.0479,0.0598,0.0358,0.0062
+Power,PWF,95,Random forest + class weights,rf,1.0,0.9768,0.9879,1.0,0.0,0.037,0.0193,0.0002
+Tool wear,TWF,46,Always 'no failure',dummy,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0
+Tool wear,TWF,46,Logistic regression + class weights,logreg,0.9476,0.6283,0.7511,0.9674,0.0719,0.0888,0.0655,0.0232
+Tool wear,TWF,46,Random forest + class weights,rf,0.9,0.8894,0.8868,0.9895,0.1031,0.1083,0.0692,0.013

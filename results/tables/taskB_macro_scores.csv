@@ -1,0 +1,4 @@
+model,macro_f1,macro_recall,macro_roc_auc
+Always 'no failure',0.0,0.0,0.5
+Logistic regression + class weights,0.8892,0.9748,0.9869
+Random forest + class weights,0.9601,0.9741,0.9971

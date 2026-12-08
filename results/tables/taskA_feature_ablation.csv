@@ -1,0 +1,5 @@
+model,features,cv_roc_auc_mean,cv_pr_auc_mean,oof_recall_tuned,oof_f1_tuned
+Logistic regression + class weights,6 raw inputs,0.8992,0.4428,0.8007,0.2407
+Logistic regression + class weights,raw + 3 engineered,0.9246,0.4532,0.8007,0.302
+Random forest + no balancing,6 raw inputs,0.9673,0.7883,0.8118,0.6918
+Random forest + no balancing,raw + 3 engineered,0.9775,0.9022,0.8007,0.8857

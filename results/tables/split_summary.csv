@@ -1,0 +1,4 @@
+set,rows,failures,failure_rate_pct
+train,8000,271,3.39
+test,2000,68,3.4
+all,10000,339,3.39

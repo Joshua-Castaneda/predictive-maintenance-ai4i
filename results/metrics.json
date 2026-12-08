@@ -1,0 +1,115 @@
+{
+  "task_a": {
+    "selected_model": "Random forest + no balancing",
+    "threshold": 0.613,
+    "n_test_rows": 2000,
+    "n_test_failures": 68,
+    "test": {
+      "accuracy": 0.9915,
+      "precision": 0.9636,
+      "recall": 0.7794,
+      "f1": 0.8618,
+      "roc_auc": 0.9774,
+      "pr_auc": 0.8947,
+      "tp": 53,
+      "fn": 15,
+      "fp": 2,
+      "tn": 1930
+    },
+    "test_ci95": {
+      "recall": [
+        0.676,
+        0.8767
+      ],
+      "precision": [
+        0.9069,
+        1.0
+      ],
+      "f1": [
+        0.7869,
+        0.9217
+      ],
+      "roc_auc": [
+        0.9525,
+        0.9951
+      ],
+      "pr_auc": [
+        0.8282,
+        0.9511
+      ],
+      "accuracy": [
+        0.987,
+        0.995
+      ]
+    },
+    "cv_roc_auc_mean": 0.9775,
+    "cv_f1_tuned": 0.8857,
+    "baseline_always_no_failure_test": {
+      "accuracy": 0.966,
+      "recall": 0.0
+    },
+    "baseline_logreg_weights_test": {
+      "recall": 0.8529,
+      "precision": 0.2132,
+      "f1": 0.3412,
+      "roc_auc": 0.9393
+    }
+  },
+  "task_b": {
+    "rows_used": 339,
+    "cv": "repeated stratified 5-fold x 5",
+    "random_forest_f1": {
+      "Heat dissipation": [
+        0.9822,
+        0.0157
+      ],
+      "Overstrain": [
+        0.9835,
+        0.0248
+      ],
+      "Power": [
+        0.9879,
+        0.0193
+      ],
+      "Tool wear": [
+        0.8868,
+        0.0692
+      ]
+    },
+    "macro": {
+      "Always 'no failure'": {
+        "f1": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.5
+      },
+      "Logistic regression + class weights": {
+        "f1": 0.8892,
+        "recall": 0.9748,
+        "roc_auc": 0.9869
+      },
+      "Random forest + class weights": {
+        "f1": 0.9601,
+        "recall": 0.9741,
+        "roc_auc": 0.9971
+      }
+    },
+    "random_failures_among_failed_cycles": 1
+  },
+  "task_c": {
+    "top_features_mean_abs_shap": {
+      "Rotational speed [rpm]": 0.0172,
+      "Temp. difference [K]": 0.016,
+      "Tool wear x torque": 0.0142,
+      "Tool wear [min]": 0.0112,
+      "Power [W]": 0.0094
+    },
+    "missed_test_failures_by_type": {
+      "Heat dissipation": 4,
+      "Overstrain": 0,
+      "Power": 0,
+      "Tool wear": 9,
+      "More than one type": 0,
+      "No failure type recorded": 2
+    }
+  }
+}
